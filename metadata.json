@@ -1,0 +1,6 @@
+{
+  "name": "Luxe Pin Artist",
+  "description": "An ultra-premium Pinterest & web banner creative generator with advanced design customizers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
